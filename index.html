@@ -3,817 +3,280 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>ShopEase - Online Shopping</title>
-
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
-body {
-    background: #f5f6fa;
-    color: #25243a;
-}
-
-header {
-    background: #25243a;
-    color: white;
-    padding: 18px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    font-size: 27px;
-    color: #ffbd59;
-    font-weight: bold;
-}
-
-nav {
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-nav a:hover {
-    color: #ffbd59;
-}
-
-.hero {
-    background: linear-gradient(120deg,#302e52,#8171b6);
-    color: white;
-    text-align: center;
-    padding: 75px 15px;
-}
-
-.hero h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    margin-bottom: 25px;
-}
-
-button {
-    cursor: pointer;
-    border: none;
-    border-radius: 6px;
-    padding: 11px 17px;
-    background: #ffbd59;
-    color: #25243a;
-    font-weight: bold;
-}
-
-button:hover {
-    opacity: .85;
-}
-
-.search-area {
-    text-align: center;
-    padding: 25px 10px 5px;
-}
-
-.search-area input {
-    width: 80%;
-    max-width: 450px;
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 7px;
-}
-
-.section {
-    padding: 40px 6%;
-}
-
-.section h2 {
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.categories {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 28px;
-}
-
-.categories button {
-    background: white;
-    border: 1px solid #ddd;
-}
-
-.categories button.active {
-    background: #302e52;
-    color: white;
-}
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-    gap: 22px;
-}
-
-.product {
-    background: white;
-    padding: 15px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #ddd;
-    text-align: center;
-    position: relative;
-}
-
-.product img {
-    width: 100%;
-    height: 175px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.product h3 {
-    margin: 13px 0 8px;
-}
-
-.price {
-    color: #55469a;
-    font-weight: bold;
-    margin: 10px;
-}
-
-.heart {
-    position: absolute;
-    top: 23px;
-    right: 23px;
-    background: white;
-    border-radius: 50%;
-    padding: 9px;
-    font-size: 19px;
-}
-
-.product button {
-    margin-top: 8px;
-    width: 100%;
-}
-
-.cart-item {
-    background: white;
-    padding: 15px;
-    margin: 12px 0;
-    border-radius: 8px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-.cart-item button {
-    margin: 3px;
-}
-
-.danger {
-    background: #e75b68;
-    color: white;
-}
-
-.secondary {
-    background: #302e52;
-    color: white;
-}
-
-.total {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    margin-top: 15px;
-    line-height: 2;
-}
-
-.checkout-form {
-    background: white;
-    max-width: 550px;
-    margin: auto;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #ddd;
-}
-
-.checkout-form input,
-.checkout-form textarea {
-    width: 100%;
-    padding: 13px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-}
-
-.checkout-form button {
-    width: 100%;
-    margin-top: 12px;
-}
-
-.order {
-    background: white;
-    padding: 18px;
-    margin: 12px 0;
-    border-radius: 8px;
-}
-
-.empty {
-    text-align: center;
-    padding: 25px;
-    color: #777;
-}
-
-footer {
-    background: #25243a;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 30px;
-}
-
-@media(max-width:600px) {
-    header {
-        justify-content: center;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    nav {
-        justify-content: center;
-    }
-
-    .section {
-        padding: 30px 4%;
-    }
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f5f5f5;color:#222}
+header{background:#5426a8;color:white;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header h2{margin:0}
+nav{display:flex;gap:12px;flex-wrap:wrap}
+button{cursor:pointer;border:0;border-radius:6px;padding:10px 15px;background:#673ab7;color:white}
+button:hover{opacity:.85}
+nav button{background:white;color:#5426a8}
+.hero{text-align:center;padding:45px 15px;background:#e8ddff}
+.hero h1{color:#5426a8}
+.container{padding:25px 5%}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+.card{background:white;padding:14px;border-radius:10px;box-shadow:0 2px 8px #ddd;text-align:center}
+.card img{width:100%;height:175px;object-fit:cover;border-radius:8px}
+.card h3{margin:10px 0}
+.price{color:#5426a8;font-weight:bold}
+.card button{margin:4px}
+input{width:100%;padding:12px;margin:9px 0;border:1px solid #ccc;border-radius:6px}
+.panel{background:white;padding:25px;border-radius:10px;max-width:450px;margin:25px auto;box-shadow:0 2px 8px #ddd}
+.panel h2{text-align:center;color:#5426a8}
+.hidden{display:none}
+.item{background:white;margin:10px 0;padding:15px;border-radius:8px}
+footer{text-align:center;background:#302044;color:white;padding:20px;margin-top:30px}
 </style>
 </head>
-
 <body>
 
 <header>
-    <div class="logo">ShopEase 🛍️</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#products">Products</a>
-        <a href="#wishlist">❤️ Wishlist</a>
-        <a href="#cart">🛒 Cart (<span id="cartCount">0</span>)</a>
-        <a href="#orders">My Orders</a>
-    </nav>
+<h2>🛍️ ShopEase</h2>
+<nav>
+<button onclick="show('home')">Home</button>
+<button onclick="show('wishlist')">❤️ Wishlist</button>
+<button onclick="show('cart')">🛒 Cart (<span id="count">0</span>)</button>
+<button onclick="show('orders')">Orders</button>
+<button onclick="show('login')">Login</button>
+<button onclick="show('signup')">Sign Up</button>
+<button onclick="show('account')">My Account</button>
+</nav>
 </header>
 
-<section class="hero" id="home">
-    <h1>Welcome to ShopEase</h1>
-    <p>Discover amazing products at amazing prices!</p>
-    <button onclick="goTo('products')">Shop Now</button>
-</section>
-
-<div class="search-area">
-    <input type="text" id="search"
-    placeholder="Search products..."
-    oninput="showProducts()">
+<section id="home">
+<div class="hero">
+<h1>Welcome to ShopEase!</h1>
+<p>Shop Smart, Shop Easy.</p>
+<p>Discover amazing products at great prices.</p>
 </div>
-
-<section class="section" id="products">
-    <h2>Our Products</h2>
-
-    <div class="categories">
-        <button class="active" onclick="setCategory('All',this)">All</button>
-        <button onclick="setCategory('Men',this)">Men</button>
-        <button onclick="setCategory('Women',this)">Women</button>
-        <button onclick="setCategory('Electronics',this)">Electronics</button>
-        <button onclick="setCategory('Accessories',this)">Accessories</button>
-    </div>
-
-    <div class="product-grid" id="productList"></div>
+<div class="container">
+<h2>Our Products</h2>
+<div class="products" id="products"></div>
+</div>
 </section>
 
-<section class="section" id="wishlist">
-    <h2>❤️ My Wishlist</h2>
-    <div class="product-grid" id="wishlistList"></div>
+<section id="login" class="hidden">
+<div class="panel">
+<h2>Account Login</h2>
+<form onsubmit="login(event)">
+<input id="loginEmail" type="email" placeholder="Enter Email" required>
+<input id="loginPass" type="password" placeholder="Enter Password" required>
+<button type="submit">Login</button>
+</form>
+<p>New user? <a href="#" onclick="show('signup')">Create Account</a></p>
+</div>
 </section>
 
-<section class="section" id="cart">
-    <h2>🛒 Shopping Cart</h2>
-
-    <div id="cartList"></div>
-
-    <div class="total">
-        <h3>Order Summary</h3>
-        <p>Subtotal: ₹<span id="subtotal">0</span></p>
-        <p>Delivery: ₹<span id="delivery">0</span></p>
-        <h3>Total: ₹<span id="grandTotal">0</span></h3>
-        <br>
-        <button onclick="goTo('checkout')">Proceed to Checkout</button>
-    </div>
+<section id="signup" class="hidden">
+<div class="panel">
+<h2>Create New Account</h2>
+<form onsubmit="signup(event)">
+<input id="regName" placeholder="Full Name" required>
+<input id="regEmail" type="email" placeholder="Email Address" required>
+<input id="regPass" type="password" minlength="6" placeholder="Create Password (6 characters minimum)" required>
+<button type="submit">Sign Up</button>
+</form>
+<p>Already registered? <a href="#" onclick="show('login')">Login Here</a></p>
+</div>
 </section>
 
-<section class="section" id="checkout">
-    <h2>📦 Checkout</h2>
-
-    <form class="checkout-form" onsubmit="placeOrder(event)">
-        <h3>Delivery Details</h3>
-
-        <input type="text" id="customerName"
-        placeholder="Full Name" required>
-
-        <input type="tel" id="phone"
-        placeholder="Phone Number"
-        pattern="[0-9]{10}" required>
-
-        <textarea id="address"
-        placeholder="Full Delivery Address"
-        rows="4" required></textarea>
-
-        <button type="submit">Place Order</button>
-
-        <p style="font-size:12px;color:#777;margin-top:12px">
-        Demo checkout only. No real payment is collected.
-        </p>
-    </form>
+<section id="account" class="hidden">
+<div class="panel">
+<h2>My Account</h2>
+<div id="profile">Please login first.</div>
+<button onclick="logout()">Logout</button>
+</div>
 </section>
 
-<section class="section" id="orders">
-    <h2>📋 My Orders</h2>
-    <div id="orderList"></div>
+<section id="wishlist" class="hidden">
+<div class="container">
+<h2>❤️ My Wishlist</h2>
+<div id="wishItems"></div>
+</div>
+</section>
+
+<section id="cart" class="hidden">
+<div class="container">
+<h2>🛒 Shopping Cart</h2>
+<div id="cartItems"></div>
+<h3 id="total">Total: ₹0</h3>
+<button onclick="checkout()">Place Order</button>
+</div>
+</section>
+
+<section id="orders" class="hidden">
+<div class="container">
+<h2>My Orders</h2>
+<div id="orderItems">No orders yet.</div>
+</div>
 </section>
 
 <footer>
-    <h2>ShopEase 🛍️</h2>
-    <p>Online Shopping Made Easy</p>
-    <p>© 2026 ShopEase | All Rights Reserved</p>
+<p>© 2026 ShopEase | Online Shopping Website</p>
+<p>Designed for College Minor Project</p>
 </footer>
 
 <script>
-
-// PRODUCT DATABASE
-
-const products = [
-    {
-        id:1,
-        name:"Stylish Shoes",
-        category:"Men",
-        price:999,
-        image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
-    },
-    {
-        id:2,
-        name:"Smart Watch",
-        category:"Electronics",
-        price:1499,
-        image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
-    },
-    {
-        id:3,
-        name:"Fashion Bag",
-        category:"Women",
-        price:799,
-        image:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500"
-    },
-    {
-        id:4,
-        name:"Headphones",
-        category:"Electronics",
-        price:1999,
-        image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
-    },
-    {
-        id:5,
-        name:"Sunglasses",
-        category:"Accessories",
-        price:499,
-        image:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
-    },
-    {
-        id:6,
-        name:"Backpack",
-        category:"Men",
-        price:899,
-        image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
-    },
-    {
-        id:7,
-        name:"Camera",
-        category:"Electronics",
-        price:2499,
-        image:"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"
-    },
-    {
-        id:8,
-        name:"Women's Shoes",
-        category:"Women",
-        price:1299,
-        image:"https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500"
-    },
-    {
-        id:9,
-        name:"T-Shirt",
-        category:"Men",
-        price:599,
-        image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
-    },
-    {
-        id:10,
-        name:"Handbag",
-        category:"Women",
-        price:1599,
-        image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
-    },
-    {
-        id:11,
-        name:"Bluetooth Speaker",
-        category:"Electronics",
-        price:1199,
-        image:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500"
-    },
-    {
-        id:12,
-        name:"Watch",
-        category:"Accessories",
-        price:899,
-        image:"https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500"
-    }
+const products=[
+{id:1,name:"Smart Watch",price:1499,img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"},
+{id:2,name:"Headphones",price:999,img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"},
+{id:3,name:"Shoes",price:1299,img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"},
+{id:4,name:"Handbag",price:899,img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"},
+{id:5,name:"Sunglasses",price:499,img:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"},
+{id:6,name:"Camera",price:2499,img:"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"},
+{id:7,name:"Perfume",price:799,img:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=500"},
+{id:8,name:"Laptop",price:39999,img:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"}
 ];
 
-// SAVED DATA
+let cart=JSON.parse(localStorage.getItem("cart")||"[]");
+let wishlist=JSON.parse(localStorage.getItem("wishlist")||"[]");
+let orders=JSON.parse(localStorage.getItem("orders")||"[]");
 
-let cart = JSON.parse(localStorage.getItem("shopCart")) || [];
-let wishlist = JSON.parse(localStorage.getItem("shopWishlist")) || [];
-let orders = JSON.parse(localStorage.getItem("shopOrders")) || [];
-
-let currentCategory = "All";
-
-function saveData() {
-    localStorage.setItem("shopCart",JSON.stringify(cart));
-    localStorage.setItem("shopWishlist",JSON.stringify(wishlist));
-    localStorage.setItem("shopOrders",JSON.stringify(orders));
+function show(id){
+document.querySelectorAll("section").forEach(s=>s.classList.add("hidden"));
+document.getElementById(id).classList.remove("hidden");
+if(id==="cart")renderCart();
+if(id==="wishlist")renderWishlist();
+if(id==="orders")renderOrders();
+if(id==="account")renderProfile();
+window.scrollTo(0,0);
 }
 
-// NAVIGATION
-
-function goTo(id) {
-    document.getElementById(id).scrollIntoView({
-        behavior:"smooth"
-    });
+function renderProducts(){
+document.getElementById("products").innerHTML=products.map(p=>`
+<div class="card">
+<img src="${p.img}" alt="${p.name}">
+<h3>${p.name}</h3>
+<p class="price">₹${p.price}</p>
+<button onclick="addCart(${p.id})">Add to Cart</button>
+<button onclick="addWish(${p.id})">❤️ Wishlist</button>
+</div>`).join("");
 }
 
-// SHOW PRODUCTS
-
-function showProducts() {
-
-    const search = document.getElementById("search").value.toLowerCase();
-
-    const filtered = products.filter(p => {
-
-        const categoryMatch =
-        currentCategory === "All" ||
-        p.category === currentCategory;
-
-        const searchMatch =
-        p.name.toLowerCase().includes(search);
-
-        return categoryMatch && searchMatch;
-    });
-
-    const list = document.getElementById("productList");
-
-    if(filtered.length === 0) {
-        list.innerHTML = '<p class="empty">No products found.</p>';
-        return;
-    }
-
-    list.innerHTML = filtered.map(p => `
-        <div class="product">
-
-            <button class="heart"
-            onclick="toggleWishlist(${p.id})">
-            ${wishlist.includes(p.id) ? "❤️" : "🤍"}
-            </button>
-
-            <img src="${p.image}"
-            alt="${p.name}"
-            onerror="this.src='https://placehold.co/300x200?text=Product'">
-
-            <h3>${p.name}</h3>
-
-            <p>${p.category}</p>
-
-            <div class="price">₹${p.price}</div>
-
-            <button onclick="addToCart(${p.id})">
-            Add to Cart 🛒
-            </button>
-
-        </div>
-    `).join("");
+function addCart(id){
+cart.push(id);
+save();
+alert("Product added to cart!");
 }
 
-// CATEGORY FILTER
-
-function setCategory(category,button) {
-
-    currentCategory = category;
-
-    document.querySelectorAll(".categories button")
-    .forEach(b => b.classList.remove("active"));
-
-    button.classList.add("active");
-
-    showProducts();
+function addWish(id){
+if(!wishlist.includes(id))wishlist.push(id);
+save();
+alert("Added to Wishlist!");
 }
 
-// ADD TO CART
-
-function addToCart(id) {
-
-    const item = cart.find(p => p.id === id);
-
-    if(item) {
-        item.quantity++;
-    } else {
-        cart.push({
-            id:id,
-            quantity:1
-        });
-    }
-
-    saveData();
-    updateCart();
-
-    alert("Product added to cart successfully!");
+function save(){
+localStorage.setItem("cart",JSON.stringify(cart));
+localStorage.setItem("wishlist",JSON.stringify(wishlist));
+localStorage.setItem("orders",JSON.stringify(orders));
+document.getElementById("count").innerText=cart.length;
 }
 
-// REMOVE FROM CART
-
-function removeFromCart(id) {
-
-    cart = cart.filter(p => p.id !== id);
-
-    saveData();
-    updateCart();
+function renderCart(){
+let el=document.getElementById("cartItems");
+el.innerHTML=cart.length?cart.map((id,i)=>{
+let p=products.find(x=>x.id===id);
+return `<div class="item">${p.name} - ₹${p.price}
+<button onclick="removeCart(${i})">Remove</button></div>`;
+}).join(""):"Your cart is empty.";
+let total=cart.reduce((sum,id)=>sum+products.find(p=>p.id===id).price,0);
+document.getElementById("total").innerText="Total: ₹"+total;
 }
 
-// CHANGE QUANTITY
-
-function changeQuantity(id,amount) {
-
-    const item = cart.find(p => p.id === id);
-
-    if(!item) return;
-
-    item.quantity += amount;
-
-    if(item.quantity <= 0) {
-        removeFromCart(id);
-        return;
-    }
-
-    saveData();
-    updateCart();
+function removeCart(i){
+cart.splice(i,1);save();renderCart();
 }
 
-// UPDATE CART
-
-function updateCart() {
-
-    const list = document.getElementById("cartList");
-
-    let subtotal = 0;
-
-    document.getElementById("cartCount").innerText =
-    cart.reduce((sum,item) => sum + item.quantity,0);
-
-    if(cart.length === 0) {
-
-        list.innerHTML =
-        '<p class="empty">Your cart is empty! 🛒</p>';
-
-    } else {
-
-        list.innerHTML = cart.map(item => {
-
-            const p = products.find(x => x.id === item.id);
-
-            if(!p) return "";
-
-            subtotal += p.price * item.quantity;
-
-            return `
-                <div class="cart-item">
-
-                    <div>
-                        <h3>${p.name}</h3>
-                        <p>₹${p.price} × ${item.quantity}</p>
-                    </div>
-
-                    <div>
-                        <button onclick="changeQuantity(${p.id},-1)">−</button>
-                        <b>${item.quantity}</b>
-                        <button onclick="changeQuantity(${p.id},1)">+</button>
-                        <button class="danger"
-                        onclick="removeFromCart(${p.id})">
-                        Remove
-                        </button>
-                    </div>
-
-                </div>
-            `;
-
-        }).join("");
-    }
-
-    const delivery = subtotal > 0 ? 49 : 0;
-
-    document.getElementById("subtotal").innerText = subtotal;
-    document.getElementById("delivery").innerText = delivery;
-    document.getElementById("grandTotal").innerText =
-    subtotal + delivery;
+function renderWishlist(){
+let el=document.getElementById("wishItems");
+el.innerHTML=wishlist.length?wishlist.map(id=>{
+let p=products.find(x=>x.id===id);
+return `<div class="item">${p.name} - ₹${p.price}
+<button onclick="addCart(${id})">Add to Cart</button>
+<button onclick="removeWish(${id})">Remove</button></div>`;
+}).join(""):"Your wishlist is empty.";
 }
 
-// WISHLIST
-
-function toggleWishlist(id) {
-
-    if(wishlist.includes(id)) {
-
-        wishlist = wishlist.filter(x => x !== id);
-
-    } else {
-
-        wishlist.push(id);
-
-    }
-
-    saveData();
-    showProducts();
-    showWishlist();
+function removeWish(id){
+wishlist=wishlist.filter(x=>x!==id);save();renderWishlist();
 }
 
-function showWishlist() {
-
-    const list = document.getElementById("wishlistList");
-
-    const items = products.filter(p => wishlist.includes(p.id));
-
-    if(items.length === 0) {
-
-        list.innerHTML =
-        '<p class="empty">No favourite products yet ❤️</p>';
-
-        return;
-    }
-
-    list.innerHTML = items.map(p => `
-        <div class="product">
-
-            <img src="${p.image}" alt="${p.name}"
-            onerror="this.src='https://placehold.co/300x200?text=Product'">
-
-            <h3>${p.name}</h3>
-            <p class="price">₹${p.price}</p>
-
-            <button onclick="addToCart(${p.id})">
-            Add to Cart
-            </button>
-
-            <button class="danger"
-            onclick="toggleWishlist(${p.id})">
-            Remove ❤️
-            </button>
-
-        </div>
-    `).join("");
+function signup(e){
+e.preventDefault();
+let name=document.getElementById("regName").value.trim();
+let email=document.getElementById("regEmail").value.trim().toLowerCase();
+let password=document.getElementById("regPass").value;
+let users=JSON.parse(localStorage.getItem("users")||"[]");
+if(users.some(u=>u.email===email)){
+alert("Email already registered. Please login.");return;
+}
+users.push({name,email,password});
+localStorage.setItem("users",JSON.stringify(users));
+localStorage.setItem("currentUser",email);
+alert("Account created successfully!");
+e.target.reset();
+show("account");
 }
 
-// PLACE ORDER
-
-function placeOrder(event) {
-
-    event.preventDefault();
-
-    if(cart.length === 0) {
-
-        alert("Your cart is empty!");
-        goTo("cart");
-        return;
-    }
-
-    const name = document.getElementById("customerName").value;
-    const phone = document.getElementById("phone").value;
-    const address = document.getElementById("address").value;
-
-    let total = 0;
-
-    const orderedItems = cart.map(item => {
-
-        const p = products.find(x => x.id === item.id);
-
-        total += p.price * item.quantity;
-
-        return {
-            name:p.name,
-            price:p.price,
-            quantity:item.quantity
-        };
-
-    });
-
-    if(total > 0) total += 49;
-
-    const order = {
-        orderId:"SE" + Date.now(),
-        name:name,
-        phone:phone,
-        address:address,
-        items:orderedItems,
-        total:total,
-        date:new Date().toLocaleString(),
-        status:"Order Placed"
-    };
-
-    orders.unshift(order);
-
-    cart = [];
-
-    saveData();
-
-    updateCart();
-    showOrders();
-
-    document.querySelector(".checkout-form").reset();
-
-    alert("Congratulations! Your order has been placed successfully.");
-
-    goTo("orders");
+function login(e){
+e.preventDefault();
+let email=document.getElementById("loginEmail").value.trim().toLowerCase();
+let password=document.getElementById("loginPass").value;
+let users=JSON.parse(localStorage.getItem("users")||"[]");
+let user=users.find(u=>u.email===email&&u.password===password);
+if(!user){alert("Invalid email or password!");return;}
+localStorage.setItem("currentUser",email);
+alert("Login successful!");
+e.target.reset();
+show("account");
 }
 
-// ORDER HISTORY
-
-function showOrders() {
-
-    const list = document.getElementById("orderList");
-
-    if(orders.length === 0) {
-
-        list.innerHTML =
-        '<p class="empty">You have no orders yet.</p>';
-
-        return;
-    }
-
-    list.innerHTML = orders.map(order => `
-
-        <div class="order">
-
-            <h3>Order ID: ${order.orderId}</h3>
-
-            <p><b>Customer:</b> ${order.name}</p>
-
-            <p><b>Date:</b> ${order.date}</p>
-
-            <p><b>Status:</b> ${order.status}</p>
-
-            <p><b>Products:</b></p>
-
-            ${order.items.map(item => `
-                <p>${item.name} × ${item.quantity}
-                - ₹${item.price * item.quantity}</p>
-            `).join("")}
-
-            <h3>Total: ₹${order.total}</h3>
-
-        </div>
-
-    `).join("");
+function renderProfile(){
+let email=localStorage.getItem("currentUser");
+let users=JSON.parse(localStorage.getItem("users")||"[]");
+let user=users.find(u=>u.email===email);
+document.getElementById("profile").innerHTML=user?
+`<h3>Welcome, ${user.name}!</h3><p>Email: ${user.email}</p><p>Account Status: Active</p>`:
+"Please login or create an account first.";
 }
 
-// INITIALIZE WEBSITE
+function logout(){
+localStorage.removeItem("currentUser");
+alert("Logged out successfully!");
+show("home");
+}
 
-showProducts();
-showWishlist();
-updateCart();
-showOrders();
+function checkout(){
+if(!localStorage.getItem("currentUser")){
+alert("Please login before placing an order.");
+show("login");return;
+}
+if(cart.length===0){alert("Your cart is empty!");return;}
+orders.push({
+email:localStorage.getItem("currentUser"),
+items:[...cart],
+date:new Date().toLocaleString()
+});
+cart=[];
+save();
+alert("Order placed successfully!");
+show("orders");
+}
 
+function renderOrders(){
+let email=localStorage.getItem("currentUser");
+let myOrders=orders.filter(o=>o.email===email);
+document.getElementById("orderItems").innerHTML=myOrders.length?
+myOrders.map(o=>`<div class="item">
+<strong>Order Date:</strong> ${o.date}<br>
+<strong>Products:</strong> ${o.items.map(id=>products.find(p=>p.id===id).name).join(", ")}
+</div>`).join(""):"No orders yet. Login to see your orders.";
+}
+
+renderProducts();
+save();
 </script>
-
 </body>
 </html>
